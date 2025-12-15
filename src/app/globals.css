@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: var(--primary);
+  --color-primary-light: var(--primary-light);
+  --color-primary-dark: var(--primary-dark);
+  --color-secondary: var(--secondary);
+  --color-secondary-light: var(--secondary-light);
+  --color-secondary-dark: var(--secondary-dark);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-surface: var(--surface);
+  --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+  --color-border: var(--border);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  /* Couleurs principales - Dark Mode */
+  --primary: #f97316;
+  /* Orange Vibrant (Tailwind orange-500) */
+  --primary-light: #fb923c;
+  /* Orange Clair */
+  --primary-dark: #c2410c;
+  /* Orange Foncé */
+
+  /* Couleurs secondaires */
+  --secondary: #3b82f6;
+  /* Bleu Electrique */
+  --secondary-light: #60a5fa;
+  --secondary-dark: #1d4ed8;
+
+  /* Couleurs status */
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  /* Couleurs neutres - Dark Backgrounds */
+  --background: #0a0a0a;
+  /* Noir Profond */
+  --surface: #171717;
+  /* Gris très foncé */
+  --card: #171717;
+  --text: #ffffff;
+  /* Blanc */
+  --text-muted: #a3a3a3;
+  /* Gris moyen */
+  --border: #262626;
+  /* Gris foncé */
+}
+
+body {
+  background-color: var(--background);
+  color: var(--text);
+  font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+}
+
+/* Custom Utilities for Glow */
+@utility text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary;
+}
+
+@utility glow-primary {
+  box-shadow: 0 0 20px -5px var(--primary);
+}
+
+@utility glow-secondary {
+  box-shadow: 0 0 20px -5px var(--secondary);
+}
